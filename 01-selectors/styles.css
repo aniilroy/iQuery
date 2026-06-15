@@ -1,3 +1,8 @@
 body{
     background-color: red;
 }
+
+.big-title{
+    font-style: italic;
+    font-size: rem;
+}
